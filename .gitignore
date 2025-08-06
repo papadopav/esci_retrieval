@@ -1,0 +1,3 @@
+.venv/
+data/shopping_queries_dataset_examples.parquet
+data/shopping_queries_dataset_products.parquet
